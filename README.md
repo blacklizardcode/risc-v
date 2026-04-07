@@ -10,7 +10,10 @@ So the first script I made is a celcius to fahrenheit converter, it takes input,
 
 <details>
 <summary>how it works</summary> 
-first I jump into the loop with `j loop_start`, then we load the 2 constants into float registers with 
+first I jump into the loop with 
+`j loop_start`
+, then we load the 2 constants into float registers with 
+
 ```
 la t0, const1
 flw ft0, 0(t0)
